@@ -42,10 +42,6 @@ text-decoration: none;
     padding-bottom: 8px;
 }
 
-.menu-bar a.active{
-    color: rgb(91,47,201);
-    border-bottom: 3px solid rgb(91,47,201);
-}
 
 .get-start-btn{
     background-color: rgb(91,47,201);
