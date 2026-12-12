@@ -2,7 +2,7 @@
     margin: 0;
     padding:0;
     box-sizing: border-box;
-}
+}/*default css is it covers whole page*/
 
 body{
     display: flex;
@@ -11,14 +11,14 @@ body{
 }
 
 a{
-    text-decoration: none;
+    text-decoration: none;/*removes text underline*/
 }
 .upper-right {
     flex: 1;
     padding: 20px;
     display: flex;
-    flex-direction: column;
-    gap: 20px;
+    flex-direction: column;/*arrange the element in coloumn*/
+    gap: 20px;/* add spaces between elements*/
 }
 
 /*left side*/
