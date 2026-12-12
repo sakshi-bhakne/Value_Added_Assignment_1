@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial;
+    background-color: #f8f8fc;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    padding: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 35px;
+}
+
+.menu-bar {
+    display: flex;
+    gap: 30px;
+}
+
+.menu-bar a {
+    text-decoration: none;
+    color: black;
+}
+
+
+
+.book-btn {
+    background-color: #7138d5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+}
+
+
+.main {
+    height: 285px;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    position: relative;
+}
+
+.main-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.main-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.main-text {
+    position: relative;
+    color: white;
+    width: 50%;
+}
+
+.main-text h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.main-text p {
+    margin-bottom: 15px;
+    line-height: 22px;
+}
+
+.main-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-start {
+    background-color: #7138d5;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.btn-view {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+
+.info-section {
+    background-color: white;
+    width: 85%;
+    margin: -30px auto 10px;
+    padding: 15px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.info-section > div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.info-section > div > div {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    column-gap: 10px;
+}
+
+.info-section img {
+    width: 25px;
+    grid-row: span 2;
+}
+
+.info-section h1 {
+    font-size: 14px;
+}
+
+.info-section p {
+    color: gray;
+    font-size: 13px;
+}
+
+.info-section button {
+    background-color: #7138d5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+}
+
+
+.destinations {
+    text-align: center;
+    padding: 20px;
+}
+
+.destinations h1 {
+    margin-bottom: 20px;
+}
+
+.boxes {
+    display: flex;
+    gap: 15px;
+}
+
+.destination-box {
+    flex: 1;
+    position: relative;
+    color: white;
+    text-shadow: 1px 1px 4px black;
+}
+
+.imgs {
+    display: block;
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.destination-box h1 {
+    position: absolute;
+    left: 15px;
+    bottom: 35px;
+    margin: 0;
+    font-size: 20px;
+}
+
+.location {
+    position: absolute;
+    left: 15px;
+    bottom: 14px;
+    width: 12px;
+}
+
+.destination-box p {
+    position: absolute;
+    left: 32px;
+    bottom: 14px;
+    font-size: 13px;
+}
+
+.destination-box button {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    background-color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    text-shadow: none;
+}
